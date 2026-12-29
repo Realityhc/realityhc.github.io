@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LevelUp Privacy Policy</title>
+<meta name="color-scheme" content="dark light">
+<style>
+  :root{--bg:#0d0c0b;--ink:#f2ede4;--muted:#9a948a;--line:#2a2724;--accent:#ff8a3d}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f2ea;--ink:#1b1916;--muted:#6c665d;--line:#ddd5c8}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:17px/1.7 ui-sans-serif,-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  main{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+  .mark{font-weight:700;letter-spacing:.02em;color:var(--muted);font-size:15px;margin-bottom:48px}
+  .mark b{color:var(--accent)}
+  h1{font:800 44px/1.05 ui-serif,"New York",Georgia,serif;letter-spacing:-.02em;margin:0 0 12px}
+  h2{font-size:21px;margin:44px 0 8px;letter-spacing:-.01em}
+  p,li{color:var(--ink)}
+  .meta{color:var(--muted);margin:0 0 32px}
+  ul{padding-left:22px}
+  li{margin:6px 0}
+  a{color:var(--accent)}
+  .draft{border:1px dashed var(--accent);border-radius:12px;padding:12px 16px;color:var(--muted);font-size:15px;margin-bottom:32px}
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><b>■</b> Amo Build</div>
+  <div class="draft">Draft — this policy is being finalized and is not yet in effect.</div>
+
+  <h1>LevelUp Privacy Policy</h1>
+  <p class="meta">Last updated: [publication date]</p>
+
+  <p>LevelUp (“LevelUp: Life XP” on the App Store) is an iPhone app by Ihor Bozhkevych, an independent developer based in Ukraine (“I”, “me”). This policy explains what information LevelUp handles, why, and what choices you have.</p>
+  <p>In short: LevelUp has no accounts, no ads, no analytics and no tracking. Your progress stays on your device and, if you use iCloud sync, in your own private iCloud. The only information that reaches my server is what the app sends when you use the optional Live estimate in LevelUp Premium.</p>
+
+  <h2>Your progress: on your device and in your iCloud</h2>
+  <p>Your profile (name and avatar), topics, activities, history, XP, levels, streaks, streak protections and settings are stored on your device.</p>
+  <ul>
+    <li><strong>iCloud sync:</strong> this data is also stored in your private iCloud database through Apple’s CloudKit. It is protected by your Apple Account, and I cannot see or access it.</li>
+    <li><strong>Local Only:</strong> this data stays on your device. LevelUp does not sync it anywhere.</li>
+  </ul>
+  <p>To delete your data, delete the app. To also remove the iCloud copy, open Settings → [your name] → iCloud → Manage Account Storage → LevelUp → Delete Data (names may differ slightly between iOS versions). Deleting the iCloud copy removes your progress from all your devices and cannot be undone.</p>
+
+  <h2>Live estimate (LevelUp Premium)</h2>
+  <p>Live is optional. When you finish an activity in Live mode, LevelUp sends my server:</p>
+  <ul>
+    <li>the activity description you entered;</li>
+    <li>its topic: for a built-in topic, only which one it is; for a custom topic, its name and description;</li>
+    <li>the activity’s active time.</li>
+  </ul>
+  <p>My server, hosted on Cloudflare, forwards this to Google’s Gemini API, which returns an effort estimate used to set the XP multiplier. Activities in Default mode are never sent anywhere.</p>
+  <ul>
+    <li>My server does not store activity descriptions or topic names. Its logs contain only short technical result codes (for example “ok” or “timeout”), never your text.</li>
+    <li>Google processes these requests as a paid Gemini API service: it does not use them to improve its products. Google may keep them for a limited period, solely to detect abuse and policy violations, to keep its services secure, and where the law requires it.</li>
+    <li>Google’s automatic safety filters may block some descriptions. Such activities get the Standard multiplier.</li>
+    <li>Please do not put sensitive personal information, such as health details or other people’s names, in descriptions you rate with Live.</li>
+  </ul>
+  <p>To confirm that Live is available to you, the app sends my server Apple’s signed record of your subscription. It contains purchase information such as the product, purchase and expiry dates, transaction identifiers and the App Store country, but not your name, email address, Apple Account or payment details. My server checks the record and does not keep it.</p>
+
+  <h2>Purchases</h2>
+  <p>Subscriptions are sold and processed by Apple. I never receive your name, email address, payment details or Apple Account. You can manage or cancel your subscription in Settings → [your name] → Subscriptions. Apple’s handling of purchases is described in Apple’s Privacy Policy.</p>
+
+  <h2>Notifications</h2>
+  <p>Reminders are scheduled locally on your device. LevelUp also receives silent notifications from Apple’s iCloud service so that your devices stay in sync. No notification content is sent to me.</p>
+
+  <h2>Service providers</h2>
+  <ul>
+    <li><strong>Apple:</strong> iCloud (CloudKit) for sync, the App Store for purchases, and the Apple Push Notification service for silent sync notifications.</li>
+    <li><strong>Cloudflare:</strong> hosts my server for Live. Like any web host, Cloudflare processes standard technical information, such as your IP address and request details, to deliver and protect the service. Technical logs, if kept, are kept for a short period (no more than 7 days) and do not include your activity text.</li>
+    <li><strong>Google (Gemini API):</strong> produces the Live estimate, as described above.</li>
+  </ul>
+  <p>Each provider handles data under its own privacy policy. They may process data in countries other than yours, including the United States.</p>
+
+  <h2>What LevelUp does not do</h2>
+  <ul>
+    <li>No advertising, and no third-party analytics or tracking SDKs.</li>
+    <li>No selling or sharing of your data with data brokers or advertisers.</li>
+    <li>No accounts: LevelUp does not ask for your email address or phone number. The name you enter in your profile stays in your own data on your devices and in iCloud.</li>
+  </ul>
+
+  <h2>Legal bases and your rights</h2>
+  <p>If you are in the European Economic Area, the United Kingdom or another region with similar laws: I process Live requests and the subscription check to provide the service you asked for, and I keep technical logs on the basis of my legitimate interest in keeping the service secure and free from abuse.</p>
+  <p>Depending on where you live, you may have the right to access, correct or delete your personal data, to object to or restrict its processing, and to complain to your data protection authority. Most of your data is already under your control in the app and in iCloud. For any other request, write to me at the address below.</p>
+
+  <h2>Children</h2>
+  <p>LevelUp is intended for adults (18+) and is not directed at children. I do not knowingly collect personal information from anyone under 18.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, I will update this page and the date above. Significant changes will also be mentioned in the app’s release notes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests about privacy: <a href="mailto:support.amoswift@gmail.com">support.amoswift@gmail.com</a></p>
+</main>
+</body>
+</html>
